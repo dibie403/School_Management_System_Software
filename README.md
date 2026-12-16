@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="School Management System" width="100%"/>
+<img src="assets/banner.png" alt="School Management System" width="100%"/>
 
 <br/>
 
@@ -32,7 +32,7 @@ The **School Management System** is a desktop application built with **Python**,
 It is ideal for educational institutions that want to streamline administrative tasks and improve record management. It is scalable and easy to adapt to the specific needs of your school.
 
 <div align="center">
-  <img src="assets/dashboard-preview.svg" alt="Dashboard preview" width="90%"/>
+  <img src="assets/dashboard-preview.jpg" alt="Dashboard preview" width="90%"/>
   <br/>
   <sub><i>Dashboard preview (illustrative). Replace with your own screenshots in <code>/assets</code>.</i></sub>
 </div>
